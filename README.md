@@ -1,10 +1,10 @@
-# Family Expense Tracker (Demo-version)
+# Family Expense Tracker (demo-version)
 
 A web-based family expense tracking application built using HTML, CSS, JavaScript, and Firebase Realtime Database.  
 This repository contains a demo version of the project with sample data for showcase purposes.
 
 LIVE DEMO
-👉 https://your-username.github.io/family-expense-tracker-demo/
+https://gaba-bu.github.io/Expense-Tracker-Demo/
 
 FEATURES
 - Multi-user support 
