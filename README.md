@@ -23,8 +23,4 @@ FEATURES
 - Firebase Realtime Database
 - GitHub Pages
 ---
-NOTE
-This is a demo-only version.  
-The production version uses a separate Firebase database and is not publicly shared.
----
-Developed by *Samuel Manas*.
+Developed by ***Samuel Manas***.
