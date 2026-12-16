@@ -2,10 +2,10 @@
 
 A web-based family expense tracking application built using HTML, CSS, JavaScript, and Firebase Realtime Database.  
 This repository contains a demo version of the project with sample data for showcase purposes.
-
+---
 LIVE DEMO
 https://gaba-bu.github.io/Expense-Tracker-Demo/
-
+---
 FEATURES
 - Multi-user support 
 - Add, edit, and delete expenses
@@ -15,16 +15,16 @@ FEATURES
 - Export expenses to CSV
 - Real-time data synchronization using Firebase
 - Responsive and clean UI
-
+---
  TECHNOLOGY USED
 - HTML
 - CSS
 - JavaScript (Vanilla)
 - Firebase Realtime Database
 - GitHub Pages
-
+---
 NOTE
 This is a demo-only version.  
 The production version uses a separate Firebase database and is not publicly shared.
-
+---
 Developed by *Samuel Manas*.
