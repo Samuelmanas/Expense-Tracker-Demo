@@ -6,7 +6,7 @@ A web-based expense management application designed to help families record, org
 
 ## Live Demo
 
-[**View Family Expense Tracker →**](https://gaba-bu.github.io/Expense-Tracker-Demo/)
+[**View Family Expense Tracker →**](https://samuelmanas.github.io/Expense-Tracker-Demo/)
 
 ## Features
 
